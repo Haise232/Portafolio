@@ -127,7 +127,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(hove
 
   const items = document.querySelectorAll(
     '.section-title, .about-text, .contact-list, .tech-group, .tech-extra, .timeline-item, ' +
-    '.learn-card, .project-card, .edu-card, .contact-btn, .section-lead, .lab, .projects-more, .team'
+    '.learn-card, .project-card, .edu-card, .contact-btn, .section-lead, .lab, .projects-more, .team, ' +
+    '.ai-stat, .ai-sub, .hub-wrap, .ladder-card, .mix-card, .flow'
   );
   items.forEach(el => el.classList.add('build-item'));
 
